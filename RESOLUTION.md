@@ -1,0 +1,5 @@
+- README.md: Kept upstream per-night tax and round-up rules while preserving loyalty discounts.
+- package.json: Kept upstream version 2.0.0.
+- src/index.mjs: Preserved both FEATURE and POLICY exports.
+- src/pricing.mjs: Combined loyalty discounts with per-night tax calculation and round-up.
+- test/pricing.test.mjs and test/report.test.mjs: Preserved both behaviours and updated the deposit rounding expectation.

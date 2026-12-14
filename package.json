@@ -1,3 +1,4 @@
+
 {
   "name": "booking-rules",
   "private": true,
@@ -8,5 +9,5 @@
   "engines": {
     "node": ">=20"
   },
-  "version": "1.1.0"
+  "version": "2.0.0"
 }
